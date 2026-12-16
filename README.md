@@ -1,6 +1,6 @@
-# Blue-Green and Canary Delivery
+# Blue-Green and Canary Deployments on Amazon EKS with Argo Rollouts
 
-[![Blue-Green and Canary Delivery](docs/diagrams/architecture.png)](docs/diagrams/architecture.svg)
+[![Blue-Green and Canary Deployments on Amazon EKS with Argo Rollouts](docs/diagrams/architecture.png)](docs/diagrams/architecture.svg)
 
 [View SVG](docs/diagrams/architecture.svg) · [Download PNG](docs/diagrams/architecture.png) · [Edit in draw.io](docs/diagrams/architecture.drawio)
 
